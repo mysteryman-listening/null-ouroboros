@@ -1,0 +1,30 @@
+{
+  "temperature": 0.8,
+  "downfall": 0.4,
+  "has_precipitation": false,
+  "effects": {
+    "sky_color": 16747520,
+    "fog_color": 16758420,
+    "water_color": 14451076,
+    "water_fog_color": 9183316,
+    "grass_color": 4898114,
+    "foliage_color": 16738740
+  },
+  "spawners": {},
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "flower_dw:giant_flower",
+      "flower_dw:connecting_pillar"
+    ]
+  ]
+}
